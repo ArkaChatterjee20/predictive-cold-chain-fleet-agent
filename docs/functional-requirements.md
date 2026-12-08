@@ -125,6 +125,17 @@ The platform consists of seven major functional modules.
 | FR-046 | The backend shall provide APIs for approval management. |
 
 ---
+### 3.8 Kubernetes Deployment Requirement
+
+- FR-047: The system shall support containerized deployment using Docker.
+- FR-048: The system shall support local Kubernetes deployment using Minikube or kind.
+- FR-049: The system shall deploy application services using Kubernetes Deployments.
+- FR-050: The system shall expose application services using Kubernetes Services.
+- FR-051: The system shall support configuration management using ConfigMaps and Secrets.
+- FR-052: The system shall support horizontal scaling using Horizontal Pod Autoscaler.
+- FR-053: The system shall support cloud deployment using Amazon EKS.
+- FR-054: The CI/CD pipeline shall support publishing Docker images to AWS ECR and deploying them to EKS.
+- FR-055: The system shall support application health checks and Kubernetes restart policies.
 
 ## 4. Detailed System Use Cases
 

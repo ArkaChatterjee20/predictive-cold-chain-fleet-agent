@@ -287,31 +287,29 @@ Operationally sensitive actions require human authorization.
 
 ## 9. Deployment Architecture
 
-### 9.1 Local Development
+### 9.1 Local Deployment
+- Docker for containerization.
+- Docker Compose for local multi-container development.
+- Minikube or kind for local Kubernetes deployment.
+- Kubernetes manifests for application services.
 
-The project will use:
-
-- Python virtual environments.
-- Docker.
-- Docker Compose.
-- Local Kafka.
-- Local Airflow.
-- Local API and agent services.
-- GitHub Actions for automated CI.
-
-Cloud data services will be accessed through configured credentials where required.
-
-### 9.2 AWS Deployment
-
-The application deployment architecture includes:
-
-- Amazon ECR for container image storage.
-- Amazon ECS for container execution.
+### 9.2 Cloud Deployment
+- AWS ECR for Docker image storage.
+- Amazon EKS for Kubernetes orchestration.
+- GitHub Actions for CI/CD.
 - AWS IAM for access control.
-- AWS Secrets Manager for application secrets.
-- Amazon CloudWatch for logging and monitoring.
+- AWS Secrets Manager for sensitive configuration.
+- Amazon CloudWatch for infrastructure and application monitoring.
 
-Data services will retain their respective responsibilities.
+### 9.3 Kubernetes Components
+- Pods
+- Deployments
+- Services
+- ConfigMaps
+- Secrets
+- Ingress
+- Horizontal Pod Autoscaler
+- Liveness and Readiness Probes
 
 ## 10. Reliability and Data Quality
 
